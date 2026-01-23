@@ -63,12 +63,12 @@ export default function Hero() {
           </h1>
 
           {/* Subtítulo */}
-          <p className="text-xl md:text-2xl text-white/90 max-w-2xl mx-auto leading-relaxed animate-slide-up" style={{ animationDelay: '0.3s' }}>
+          <p className="text-xl md:text-2xl text-gray-100 max-w-2xl mx-auto leading-relaxed animate-slide-up" style={{ animationDelay: '0.3s' }}>
             A solução inovadora de limpeza corporativa que transforma a forma como você cuida do seu espaço de trabalho
           </p>
 
           {/* Descrição */}
-          <p className="text-lg text-white/80 max-w-xl mx-auto animate-slide-up" style={{ animationDelay: '0.4s' }}>
+          <p className="text-lg text-gray-200 max-w-xl mx-auto animate-slide-up" style={{ animationDelay: '0.4s' }}>
             Tecnologia avançada, eficiência máxima e sustentabilidade garantida para empresas modernas
           </p>
 
@@ -104,7 +104,7 @@ export default function Hero() {
           </div>
 
           {/* Badges de confiança */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 mt-16 text-white/80 text-sm animate-slide-up" style={{ animationDelay: '0.6s' }}>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 mt-16 text-gray-200 text-sm animate-slide-up" style={{ animationDelay: '0.6s' }}>
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 rounded-full bg-white/60" />
               <span>Tecnologia Patenteada</span>
