@@ -52,23 +52,23 @@ export default function Hero() {
         <div className="text-center space-y-8 animate-fade-in">
           {/* Logo/Marca */}
           <div className="inline-block mb-4">
-            <div className="px-4 py-2 rounded-full bg-white/20 backdrop-blur-sm border border-white/30 text-white text-sm font-semibold animate-slide-up" style={{ animationDelay: '0.1s' }}>
+            <div className="px-4 py-2 rounded-full bg-white/20 backdrop-blur-sm border border-white/30 text-slate-900 text-sm font-semibold animate-slide-up" style={{ animationDelay: '0.1s' }}>
               🚀 Lançamento em Breve
             </div>
           </div>
 
           {/* Título Principal */}
-          <h1 className="text-5xl md:text-7xl font-bold text-white leading-tight animate-slide-up" style={{ animationDelay: '0.2s' }}>
+          <h1 className="text-5xl md:text-7xl font-bold text-slate-900 leading-tight animate-slide-up" style={{ animationDelay: '0.2s' }}>
             Je7son
           </h1>
 
           {/* Subtítulo */}
-          <p className="text-xl md:text-2xl text-gray-100 max-w-2xl mx-auto leading-relaxed animate-slide-up" style={{ animationDelay: '0.3s' }}>
+          <p className="text-xl md:text-2xl text-slate-900 max-w-2xl mx-auto leading-relaxed animate-slide-up" style={{ animationDelay: '0.3s' }}>
             A solução inovadora de limpeza corporativa que transforma a forma como você cuida do seu espaço de trabalho
           </p>
 
           {/* Descrição */}
-          <p className="text-lg text-gray-200 max-w-xl mx-auto animate-slide-up" style={{ animationDelay: '0.4s' }}>
+          <p className="text-lg text-slate-800 max-w-xl mx-auto animate-slide-up" style={{ animationDelay: '0.4s' }}>
             Tecnologia avançada, eficiência máxima e sustentabilidade garantida para empresas modernas
           </p>
 
@@ -104,7 +104,7 @@ export default function Hero() {
           </div>
 
           {/* Badges de confiança */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 mt-16 text-gray-200 text-sm animate-slide-up" style={{ animationDelay: '0.6s' }}>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 mt-16 text-slate-800 text-sm animate-slide-up" style={{ animationDelay: '0.6s' }}>
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 rounded-full bg-white/60" />
               <span>Tecnologia Patenteada</span>
