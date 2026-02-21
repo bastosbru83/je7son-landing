@@ -44,7 +44,7 @@ export default function RoboFeatures() {
         </div>
 
         {/* Grid de features */}
-        <div className="grid md:grid-cols-3 gap-8 mb-20">
+        <div className="grid md:grid-cols-3 gap-8">
           {features.map((feature, idx) => {
             const Icon = feature.icon;
             return (
@@ -72,14 +72,6 @@ export default function RoboFeatures() {
               </div>
             );
           })}
-        </div>
-
-        {/* Seção de curiosidade */}
-        <div className="text-center py-16 border-t border-gray-800 animate-fade-in">
-          <p className="text-gray-500 text-sm uppercase tracking-widest mb-4">Pronto para descobrir?</p>
-          <h3 className="text-2xl md:text-3xl font-bold text-white">
-            O Lançamento está próximo
-          </h3>
         </div>
       </div>
     </section>
