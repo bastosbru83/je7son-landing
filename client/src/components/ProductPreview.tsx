@@ -79,7 +79,7 @@ export default function ProductPreview() {
             <div className="relative bg-gradient-to-br from-[#e6d5f5] via-[#d4b5e8] to-[#a78bdb] rounded-3xl p-8 shadow-2xl overflow-hidden group">
               {/* Imagem */}
               <img
-                src="/images/product-preview.png"
+                src="https://files.manuscdn.com/user_upload_by_module/session_file/310419663028532049/WjYzPeFUdmcRxDGK.png"
                 alt="Je7son Product"
                 className="w-full h-auto rounded-2xl object-cover transition-transform duration-500 group-hover:scale-105"
               />
