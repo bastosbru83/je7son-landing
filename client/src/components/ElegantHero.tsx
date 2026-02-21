@@ -129,14 +129,7 @@ export default function ElegantHero() {
           <div className="flex-1 h-px bg-gray-300" />
         </div>
 
-        {/* Accent Visual */}
-        <div className="fade-in-delay-4 flex justify-center">
-          <img 
-            src="https://private-us-east-1.manuscdn.com/sessionFile/YdpIky3lX7tF5ZnPfBmiXt/sandbox/sGuiYBWeBJgOwAKujhDQO4-img-2_1771678623000_na1fn_ZWxlZ2FudC1hY2NlbnQtdmlzdWFs.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWWRwSWt5M2xYN3RGNVpuUGZCbWlYdC9zYW5kYm94L3NHdWlZQldlQkpnT3dBS3VqaERRTzQtaW1nLTJfMTc3MTY3ODYyMzAwMF9uYTFmbl9aV3hsWjJGdWRDMWhZMk5sYm5RdGRtbHpkV0ZzLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE5MjAsaF8xOTIwL2Zvcm1hdCx3ZWJwL3F1YWxpdHkscV84MCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=OixAaVldMoHMGdGWC6Ov3KsQ~WrXlT30Hmpic1eCLXakOV2wk5mzYpirjdJsx3mE1zCXSW3g6uR~LQsVonYw7qrNn6CiiHPpyjnTMf~ylzyOFTh2vC5t5FseBuXIcQuRo3VqAPIP9UFWMSLz2GmzSvjaFIN-zntUEr1iu2u8uXLogL5KAEc6EtH~1in1uV704hk7sqxonj5vfyHSTRTOkINzpIKArQv8fztYJnCfDrp67wnOOEzEIhbPhkPkZyDhYax1CpBhactjoMLBsm0MncR6CdJ1-KbS2nGAdsQt0DuLcvx-h9xBxAkZ1cPZph-8TnK60krWzLtKkwecSKyA5Q__"
-            alt="Elegant accent"
-            className="w-32 h-32 object-contain opacity-80"
-          />
-        </div>
+
       </div>
 
       {/* Footer */}
