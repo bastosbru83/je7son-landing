@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Mail, Check } from "lucide-react";
+import { Mail, Check, Zap, Droplet, Sparkles } from "lucide-react";
 
 export default function ElegantHero() {
   const [email, setEmail] = useState("");
@@ -29,7 +29,19 @@ export default function ElegantHero() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-white px-4 py-12">
+    <div className="min-h-screen flex items-center justify-center bg-white px-4 py-12 relative overflow-hidden">
+      {/* Decorative Tech Elements - Top Right */}
+      <div className="absolute top-10 right-10 opacity-10 pointer-events-none">
+        <div className="w-40 h-40 border border-gray-400 rounded-full" />
+        <div className="w-32 h-32 border border-gray-400 rounded-full absolute top-5 right-5" />
+      </div>
+
+      {/* Decorative Tech Elements - Bottom Left */}
+      <div className="absolute bottom-10 left-10 opacity-10 pointer-events-none">
+        <div className="w-32 h-32 border-2 border-gray-400" style={{ transform: 'rotate(45deg)' }} />
+        <div className="w-24 h-24 border-2 border-gray-400 absolute bottom-5 left-5" style={{ transform: 'rotate(45deg)' }} />
+      </div>
+
       {/* Background Image */}
       <div 
         className="absolute inset-0 opacity-30"
@@ -42,18 +54,40 @@ export default function ElegantHero() {
 
       {/* Content */}
       <div className="relative z-10 max-w-2xl w-full text-center">
+        {/* Tech Icons Row - Representing Cleaning & Technology */}
+        <div className="flex justify-center gap-8 mb-8 fade-in">
+          <div className="flex flex-col items-center gap-2">
+            <div className="w-12 h-12 rounded-full bg-gradient-to-br from-blue-100 to-blue-50 flex items-center justify-center">
+              <Zap className="w-6 h-6 text-blue-600" />
+            </div>
+            <span className="text-xs text-gray-600 font-medium">Inteligência</span>
+          </div>
+          <div className="flex flex-col items-center gap-2">
+            <div className="w-12 h-12 rounded-full bg-gradient-to-br from-emerald-100 to-emerald-50 flex items-center justify-center">
+              <Droplet className="w-6 h-6 text-emerald-600" />
+            </div>
+            <span className="text-xs text-gray-600 font-medium">Limpeza</span>
+          </div>
+          <div className="flex flex-col items-center gap-2">
+            <div className="w-12 h-12 rounded-full bg-gradient-to-br from-purple-100 to-purple-50 flex items-center justify-center">
+              <Sparkles className="w-6 h-6 text-purple-600" />
+            </div>
+            <span className="text-xs text-gray-600 font-medium">Inovação</span>
+          </div>
+        </div>
+
         {/* Headline */}
-        <h1 className="elegant-serif text-5xl md:text-6xl lg:text-7xl text-gray-900 mb-6 fade-in leading-tight">
+        <h1 className="elegant-serif text-5xl md:text-6xl lg:text-7xl text-gray-900 mb-6 fade-in-delay-1 leading-tight">
           Algo Novo Está Chegando
         </h1>
 
         {/* Subheadline */}
-        <p className="elegant-sans text-lg md:text-xl text-gray-600 mb-12 fade-in-delay-1 max-w-lg mx-auto leading-relaxed">
+        <p className="elegant-sans text-lg md:text-xl text-gray-600 mb-12 fade-in-delay-2 max-w-lg mx-auto leading-relaxed">
           Prepare-se para descobrir uma solução que vai transformar tudo o que você conhece.
         </p>
 
         {/* Form */}
-        <form onSubmit={handleSubmit} className="fade-in-delay-2 mb-8">
+        <form onSubmit={handleSubmit} className="fade-in-delay-3 mb-8">
           <div className="flex flex-col sm:flex-row gap-3 mb-4">
             <div className="flex-1 relative">
               <input
@@ -89,14 +123,14 @@ export default function ElegantHero() {
         </form>
 
         {/* Divider */}
-        <div className="flex items-center gap-4 mb-8 fade-in-delay-3">
+        <div className="flex items-center gap-4 mb-8 fade-in-delay-4">
           <div className="flex-1 h-px bg-gray-300" />
           <span className="text-gray-500 text-sm elegant-sans">Sem spam, apenas novidades</span>
           <div className="flex-1 h-px bg-gray-300" />
         </div>
 
         {/* Accent Visual */}
-        <div className="fade-in-delay-3 flex justify-center">
+        <div className="fade-in-delay-4 flex justify-center">
           <img 
             src="https://private-us-east-1.manuscdn.com/sessionFile/YdpIky3lX7tF5ZnPfBmiXt/sandbox/sGuiYBWeBJgOwAKujhDQO4-img-2_1771678623000_na1fn_ZWxlZ2FudC1hY2NlbnQtdmlzdWFs.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWWRwSWt5M2xYN3RGNVpuUGZCbWlYdC9zYW5kYm94L3NHdWlZQldlQkpnT3dBS3VqaERRTzQtaW1nLTJfMTc3MTY3ODYyMzAwMF9uYTFmbl9aV3hsWjJGdWRDMWhZMk5sYm5RdGRtbHpkV0ZzLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE5MjAsaF8xOTIwL2Zvcm1hdCx3ZWJwL3F1YWxpdHkscV84MCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=OixAaVldMoHMGdGWC6Ov3KsQ~WrXlT30Hmpic1eCLXakOV2wk5mzYpirjdJsx3mE1zCXSW3g6uR~LQsVonYw7qrNn6CiiHPpyjnTMf~ylzyOFTh2vC5t5FseBuXIcQuRo3VqAPIP9UFWMSLz2GmzSvjaFIN-zntUEr1iu2u8uXLogL5KAEc6EtH~1in1uV704hk7sqxonj5vfyHSTRTOkINzpIKArQv8fztYJnCfDrp67wnOOEzEIhbPhkPkZyDhYax1CpBhactjoMLBsm0MncR6CdJ1-KbS2nGAdsQt0DuLcvx-h9xBxAkZ1cPZph-8TnK60krWzLtKkwecSKyA5Q__"
             alt="Elegant accent"

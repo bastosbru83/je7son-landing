@@ -232,6 +232,11 @@
     opacity: 0;
   }
 
+  .fade-in-delay-4 {
+    animation: fadeIn 0.8s ease-out 0.8s forwards;
+    opacity: 0;
+  }
+
   @keyframes fadeIn {
     from {
       opacity: 0;
