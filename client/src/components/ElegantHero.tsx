@@ -56,23 +56,28 @@ export default function ElegantHero() {
       <div className="relative z-10 max-w-2xl w-full text-center">
         {/* Tech Icons Row - Representing Cleaning & Technology */}
         <div className="flex justify-center gap-8 mb-8 fade-in">
-          <div className="flex flex-col items-center gap-2">
-            <div className="w-12 h-12 rounded-full bg-gradient-to-br from-blue-100 to-blue-50 flex items-center justify-center">
-              <Zap className="w-6 h-6 text-blue-600" />
+          {/* Intelligence Icon */}
+          <div className="flex flex-col items-center gap-2 group cursor-pointer">
+            <div className="w-12 h-12 rounded-full bg-gradient-to-br from-blue-100 to-blue-50 flex items-center justify-center transition-all duration-300 group-hover:scale-110 group-hover:shadow-lg">
+              <Zap className="w-6 h-6 text-blue-600 transition-transform duration-300 group-hover:rotate-12" />
             </div>
-            <span className="text-xs text-gray-600 font-medium">Inteligência</span>
+            <span className="text-xs text-gray-600 font-medium transition-colors duration-300 group-hover:text-blue-600">Inteligência</span>
           </div>
-          <div className="flex flex-col items-center gap-2">
-            <div className="w-12 h-12 rounded-full bg-gradient-to-br from-emerald-100 to-emerald-50 flex items-center justify-center">
-              <Droplet className="w-6 h-6 text-emerald-600" />
+
+          {/* Cleaning Icon */}
+          <div className="flex flex-col items-center gap-2 group cursor-pointer">
+            <div className="w-12 h-12 rounded-full bg-gradient-to-br from-emerald-100 to-emerald-50 flex items-center justify-center transition-all duration-300 group-hover:scale-110 group-hover:shadow-lg">
+              <Droplet className="w-6 h-6 text-emerald-600 transition-transform duration-300 group-hover:-rotate-12" />
             </div>
-            <span className="text-xs text-gray-600 font-medium">Limpeza</span>
+            <span className="text-xs text-gray-600 font-medium transition-colors duration-300 group-hover:text-emerald-600">Limpeza</span>
           </div>
-          <div className="flex flex-col items-center gap-2">
-            <div className="w-12 h-12 rounded-full bg-gradient-to-br from-purple-100 to-purple-50 flex items-center justify-center">
-              <Sparkles className="w-6 h-6 text-purple-600" />
+
+          {/* Innovation Icon */}
+          <div className="flex flex-col items-center gap-2 group cursor-pointer">
+            <div className="w-12 h-12 rounded-full bg-gradient-to-br from-purple-100 to-purple-50 flex items-center justify-center transition-all duration-300 group-hover:scale-110 group-hover:shadow-lg">
+              <Sparkles className="w-6 h-6 text-purple-600 transition-transform duration-300 group-hover:rotate-12" />
             </div>
-            <span className="text-xs text-gray-600 font-medium">Inovação</span>
+            <span className="text-xs text-gray-600 font-medium transition-colors duration-300 group-hover:text-purple-600">Inovação</span>
           </div>
         </div>
 
@@ -128,8 +133,6 @@ export default function ElegantHero() {
           <span className="text-gray-500 text-sm elegant-sans">Sem spam, apenas novidades</span>
           <div className="flex-1 h-px bg-gray-300" />
         </div>
-
-
       </div>
 
       {/* Footer */}
